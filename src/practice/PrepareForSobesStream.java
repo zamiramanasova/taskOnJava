@@ -93,5 +93,6 @@ public class PrepareForSobesStream {
                 .sorted()
                 .toList();
         System.out.println(ex2);
+
     }
 }
