@@ -19,7 +19,7 @@ public class PrepareForSobesStream {
                 .toList();
 
         System.out.println(cars);
-        System.out.println("=====================================");
+        System.out.println("======================================");
 
 
         List<Car> example = list.stream()
