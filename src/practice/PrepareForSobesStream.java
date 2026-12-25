@@ -34,7 +34,7 @@ public class PrepareForSobesStream {
                 .toList();
 
         System.out.println(a);
-        System.out.println("========");
+        System.out.println("=========");
 
         boolean has = list.stream()
                 .anyMatch(e -> e.getAge() > 38);
